@@ -21,7 +21,16 @@ body{font-family:Inter,Arial,sans-serif;overflow-wrap:anywhere}.logo{flex-shrink
 .trace rect{stroke-dashoffset:var(--start);width:calc(100% - 4px);height:calc(100% - 4px);fill:none;stroke:currentColor;stroke-linecap:round;stroke-width:2.5px;animation:perimeter 3s linear infinite paused}
 .trace rect:first-child{filter:blur(5px);stroke-width:8px;opacity:.8}
 .trace rect:last-child{stroke:white;stroke-width:2px}
-@keyframes perimeter{to{stroke-dashoffset:calc(var(--start) - 100)}}
+.trace rect:nth-child(1){animation-name:perimeter0}
+@keyframes perimeter0{from{stroke-dashoffset:-0px}to{stroke-dashoffset:-100px}}
+.trace rect:nth-child(2){animation-name:perimeter1}
+@keyframes perimeter1{from{stroke-dashoffset:-3px}to{stroke-dashoffset:-103px}}
+.trace rect:nth-child(3){animation-name:perimeter2}
+@keyframes perimeter2{from{stroke-dashoffset:-7px}to{stroke-dashoffset:-107px}}
+.trace rect:nth-child(4){animation-name:perimeter3}
+@keyframes perimeter3{from{stroke-dashoffset:-11px}to{stroke-dashoffset:-111px}}
+.trace rect:nth-child(5){animation-name:perimeter4}
+@keyframes perimeter4{from{stroke-dashoffset:-17px}to{stroke-dashoffset:-117px}}
 #work article:is(:focus-within,:active,.lit){border-color:var(--ink);box-shadow:0 12px 36px -14px var(--glow),0 0 20px -10px var(--ink);transform:translateY(-5px)}
 #work article:is(:focus-within,:active,.lit) .trace{opacity:1}
 #work article:is(:focus-within,:active,.lit) .trace rect{animation-play-state:running}
